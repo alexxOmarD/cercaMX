@@ -1,0 +1,14 @@
+# ledger: epoch, command, task, exit, code, ms, agent, harness (exit - = ended in an exec; #sum rows = older lines, counted)
+1797364297	start	-	0	-	1000	-	claude-code
+1797364297	start	-	0	-	9000	-	claude-code
+1797364297	start	-	0	-	8000	-	claude-code
+1797364077	dash	-	0	-	1458	-	claude-code
+1797364297	board	-	0	-	1000	-	claude-code
+1797364090	dash	-	0	-	2589	-	claude-code
+1797364122	status	CER-004	0	-	5000	crismmolina-1	claude-code
+1797364130	claim	CER-004	3	overlap	6000	crismmolina-1	claude-code
+1797364139	next	-	0	-	3000	crismmolina-1	claude-code
+1797364166	status	CER-002	0	-	2000	crismmolina-1	claude-code
+1797364169	claim	CER-002	0	-	4000	crismmolina-1	claude-code
+1797364173	inbox	-	0	-	1000	crismmolina-1	claude-code
+1797364294	checkpoint	CER-002	0	-	3000	crismmolina-1	claude-code
