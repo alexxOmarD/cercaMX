@@ -4,6 +4,7 @@
 # ledger: epoch, command, task, exit, code, ms, agent, harness (exit - = ended in an exec; #sum rows = older lines, counted)
 # ledger: epoch, command, task, exit, code, ms, agent, harness (exit - = ended in an exec; #sum rows = older lines, counted)
 # ledger: epoch, command, task, exit, code, ms, agent, harness (exit - = ended in an exec; #sum rows = older lines, counted)
+# ledger: epoch, command, task, exit, code, ms, agent, harness (exit - = ended in an exec; #sum rows = older lines, counted)
 1797356721	start	-	1	-	105866	-	claude-code
 1797356843	start	-	1	-	92544	-	claude-code
 1797356942	start	-	1	-	94210	-	claude-code
@@ -33,3 +34,5 @@
 1797362190	start	-	0	-	140751	-	claude-code
 1797362731	claim	CER-001	0	-	44889	alexis-1	claude-code
 1797362736	inbox	-	0	-	4228	alexis-1	claude-code
+1797362907	red	CER-001	0	-	45898	alexis-1	claude-code
+1797363374	done	CER-001	0	-	92303	alexis-1	claude
