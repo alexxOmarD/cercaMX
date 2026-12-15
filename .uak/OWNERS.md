@@ -5,17 +5,18 @@ An owner is not a prerequisite for everyone: consumers work on published contrac
 
 | Pattern | Owner task |
 |---|---|
-| pyproject.toml | HACK-001 |
-| uv.lock | HACK-001 |
-| package.json | HACK-001 |
-| package-lock.json | HACK-001 |
-| web/package.json | HACK-001 |
-| web/package-lock.json | HACK-001 |
-| app/main.py | HACK-001 |
-| web/src/App.tsx | HACK-001 |
-| app/schemas/ | HACK-002 |
-| web/DESIGN.md | HACK-002 |
-| .github/workflows/ | HACK-001 |
-| .uak/PROJECT.md | HACK-001 |
-
-Delete rows for technologies you don't use. `/uak-plan` creates HACK-001 (setup) and HACK-002 (contract).
+| package.json | CER-001 |
+| package-lock.json | CER-001 |
+| web/package.json | CER-001 |
+| api/package.json | CER-001 |
+| api/wrangler.toml | CER-001 |
+| api/src/index.ts | CER-001 |
+| api/migrations/ | CER-001 |
+| shared/ | CER-001 |
+| .github/workflows/ | CER-001 |
+| .uak/PROJECT.md | CER-001 |
+| web/src/App.tsx | CER-003 |
+| web/DESIGN.md | CER-003 |
+| web/src/index.css | CER-003 |
+| web/src/lib/ui/ | CER-003 |
+| api/src/payments/ | CER-004 |
