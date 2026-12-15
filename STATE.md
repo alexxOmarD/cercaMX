@@ -1,16 +1,16 @@
 # STATE
 
 Phase: execution
-Updated: 1797362686
+Updated: 1797363282
 AVAILABLE: CER-002 CER-003 CER-004 CER-005 CER-006 CER-007 CER-008 CER-009 
-CLAIMED: CER-001 
+CLAIMED: -
 BLOCKED: -
-REVIEW: -
+REVIEW: CER-001 
 INTEGRATED: -
 CANCELLED: -
 
 Claims (first 24; status --task ID shows detail):
-CER-001 | CLAIMED | alexis-1 | until 1797365386
+CER-001 | REVIEW | alexis-1 | until 1797377682
 
 Blockers: BLOCKED tasks; use status --task ID --summary.
 Current decisions (last 5):
