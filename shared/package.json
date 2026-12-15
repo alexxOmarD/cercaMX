@@ -1,0 +1,12 @@
+{
+  "name": "@cerca/shared",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./schemas.ts",
+    "./schemas": "./schemas.ts",
+    "./fixtures/*": "./fixtures/*",
+    "./testing/*": "./testing/*"
+  },
+  "dependencies": { "zod": "^3.23.0" }
+}

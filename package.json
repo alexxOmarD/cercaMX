@@ -1,0 +1,19 @@
+{
+  "name": "cerca",
+  "private": true,
+  "type": "module",
+  "workspaces": ["shared", "api", "web"],
+  "scripts": {
+    "build": "npm run build --workspace web",
+    "test": "npm test --workspace api && npm test --workspace web",
+    "dev:web": "npm run dev --workspace web",
+    "dev:api": "npm run dev --workspace api",
+    "db:migrate:local": "npm run db:migrate:local --workspace api",
+    "deploy": "npm run build && npm run deploy --workspace api",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.6.0"
+  }
+}

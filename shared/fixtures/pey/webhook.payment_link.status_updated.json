@@ -1,0 +1,1 @@
+{ "type": "payment_link.status_updated", "timestamp": "2026-12-15T18:45:00Z", "data": { "id": "pl_0001", "status": "paid", "transactionId": "tx_pl_0001", "amount": 117, "paymentMethod": "CODI", "clientReferenceId": "ped_0001" } }

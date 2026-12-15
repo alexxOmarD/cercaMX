@@ -1,0 +1,1 @@
+{ "type": "codi.pn.payment_received", "timestamp": "2026-12-15T18:40:00Z", "data": { "transactionId": "tx_pn_0001", "codiId": "codi_pn_0001", "amount": 117, "paymentMethod": "CODI", "datePaid": "2026-12-15T18:40:00Z" } }

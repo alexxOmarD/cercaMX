@@ -1,0 +1,11 @@
+{
+  "name": "Cerca",
+  "short_name": "Cerca",
+  "description": "El comercio de siempre, para todas las generaciones.",
+  "lang": "es-MX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f7a3d",
+  "icons": []
+}

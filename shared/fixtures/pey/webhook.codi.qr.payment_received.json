@@ -1,0 +1,1 @@
+{ "type": "codi.qr.payment_received", "timestamp": "2026-12-15T18:30:00Z", "data": { "transactionId": "tx_qr_0001", "codiQrId": "IDC0000000001", "amount": 85, "paymentMethod": "CODI", "datePaid": "2026-12-15T18:30:00Z" } }
