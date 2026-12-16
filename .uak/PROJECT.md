@@ -44,7 +44,7 @@ Autonomy: yes
 Auto-Merge: yes
 Review-Mode: claims
 Plan-Channel: claims
-Freeze-Epoch: 1797375987
+Freeze-Epoch: 1797398742
 Lease-Seconds: 2700
 Review-Lease-Seconds: 14400
 Events-Per-Session: 100
@@ -67,5 +67,5 @@ Additive-Paths: -
 UI-Paths: app/, components/, src/app/, src/components/
 Test-First: yes
 ```
-Start-Epoch: 1797357780
-Deadline-Epoch: 1797379200
+Start-Epoch: 1797387420
+Deadline-Epoch: 1797400740
