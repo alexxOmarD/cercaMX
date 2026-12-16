@@ -1,7 +1,7 @@
 # STATE
 
-Phase: feature freeze; authorized fixes, rehearsal and submission only
-Updated: 1797387422
+Phase: execution
+Updated: 1797387720
 AVAILABLE: CER-003 CER-004 CER-005 CER-006 CER-007 CER-008 CER-009 
 CLAIMED: CER-002 
 BLOCKED: -
